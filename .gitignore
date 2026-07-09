@@ -1,0 +1,11 @@
+node_modules
+.env
+.venv
+__pycache__
+.pytest_cache
+*.pyc
+.DS_Store
+backend/data/notifications.json
+backend/data/*.tmp
+frontend/dist
+coverage
